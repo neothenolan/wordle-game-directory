@@ -262,4 +262,12 @@ export const games = [
     difficulty: "Medium",
     url: "https://guessthe.game/",
   },
+  {
+    id: 31,
+    name: "WordJump",
+    description: "A free daily word ladder: change one letter at a time to climb from the start word to the target word.",
+    category: "Daily Puzzles",
+    difficulty: "Medium",
+    url: "https://wordjump.fun/",
+  },
 ];
